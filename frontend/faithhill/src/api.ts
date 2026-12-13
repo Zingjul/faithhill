@@ -235,10 +235,20 @@ export function formatShortDate(value: string): string {
   });
 }
 
-/** Build the hero service line, e.g. "Join us Sundays at 9AM & 10:45AM". */
+/**
+ * Build the hero service line, e.g. "Join us Sundays at 9AM & 10:45AM".
+ *
+ * Falls back to the known Sunday times rather than a vague line, so the hero
+ * still tells a first-time visitor when to come if the API is cold (Render's
+ * free tier sleeps) or the request fails.
+ */
+export const DEFAULT_SUNDAY_TIMES = ["9AM", "10:45AM"];
+
 export function serviceLine(times: ServiceTime[]): string {
   const sundays = times.filter((t) => t.day_of_week === 6);
-  if (sundays.length === 0) return "Join us for church this Sunday";
+  if (sundays.length === 0) {
+    return `Join us Sundays at ${DEFAULT_SUNDAY_TIMES.join(" & ")}`;
+  }
   const at = sundays.map((t) => formatTime(t.start_time)).join(" & ");
   return `Join us Sundays at ${at}`;
 }

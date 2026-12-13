@@ -5,6 +5,7 @@ import {
   formatTime,
   sermonArtwork,
   serviceLine,
+  DEFAULT_SUNDAY_TIMES,
   type Announcement,
   type Sermon,
 } from "../api";
@@ -32,7 +33,7 @@ export default function Home() {
   const sundayLabel =
     sundays.length > 0
       ? `${sundays.map((t) => formatTime(t.start_time)).join(" & ")} ON SUNDAYS`
-      : "SUNDAYS";
+      : `${DEFAULT_SUNDAY_TIMES.join(" & ")} ON SUNDAYS`;
 
   return (
     <>
