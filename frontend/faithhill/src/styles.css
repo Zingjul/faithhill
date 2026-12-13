@@ -222,7 +222,8 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 
 .menu-toggle {
   display: inline-flex; align-items: center; gap: 0.55rem;
-  padding: 0.5rem 1.1rem; border-radius: 999px; border: 0;
+  min-height: 44px; padding: 0.5rem 1.15rem;
+  border-radius: 999px; border: 0; -webkit-tap-highlight-color: transparent;
   font-family: var(--font-display); font-weight: 600; font-size: 0.95rem;
   background: rgba(25, 27, 32, 0.55); color: #fff;
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
@@ -515,29 +516,71 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 .two-col-detail { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.6rem; margin-top: 1.6rem; }
 
 /* ---------------------------------------------------------------- footer */
-.site-footer { background: var(--dark); color: #cfd3da; margin-top: 0; }
+.site-footer {
+  background: var(--dark); color: rgba(242, 240, 234, 0.72);
+  padding-block: var(--space-section) 0;
+}
 .footer-grid {
-  display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: clamp(2rem, 4vw, 3.5rem);
-  padding-block: var(--space-section) 2.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 2fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
-.footer-brand .brand-link { color: #fff; }
-.footer-brand p { max-width: 34ch; font-size: 0.95rem; line-height: 1.6; }
-.footer-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 1.2rem 0 1.8rem; }
-.footer-contact { font-size: 0.88rem; display: grid; gap: 0.35rem; }
-.footer-contact a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* --- brand column ------------------------------------------------------- */
+.footer-brand .brand-link { color: #fff; margin-bottom: 1.4rem; }
+.footer-brand .brand-link:hover { opacity: 0.85; }
+.footer-times {
+  font-family: var(--font-display); font-weight: 600;
+  font-size: 1.02rem; color: #fff; margin: 0 0 0.9rem; max-width: 30ch;
+}
+.footer-invite { font-size: 0.94rem; line-height: 1.65; max-width: 34ch; margin: 0; }
+
+/* min-width: 0 on each pill is what stops the long label being squeezed into
+   a near-square box. Without it, flex shrinks the text to one word per line
+   and border-radius: 999px renders that box as a circle. */
+.footer-actions {
+  display: flex; gap: 0.7rem; flex-wrap: wrap;
+  margin: 1.8rem 0 2rem;
+}
+.footer-actions .btn-pill { min-width: 0; }
+
+.footer-contact {
+  font-style: normal; display: grid; gap: 0.7rem;
+  font-size: 0.92rem; line-height: 1.5;
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.footer-contact a { color: #fff; width: fit-content; }
+.footer-contact a:hover { color: var(--blue); }
+.footer-address { display: grid; gap: 0.15rem; }
+
+/* --- link columns ------------------------------------------------------- */
+.footer-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
 .footer-col h5 {
-  font-family: var(--font-body); font-size: 0.74rem; text-transform: uppercase;
-  letter-spacing: 0.12em; color: var(--muted); margin: 0 0 0.9rem;
+  font-family: var(--font-body); font-size: 0.72rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.13em;
+  color: rgba(242, 240, 234, 0.45); margin: 0 0 1rem;
 }
-.footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+.footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
 .footer-col a, .footer-col button.linklike {
-  font-weight: 600; font-size: 0.95rem; color: #e6e8ec; background: none; border: 0; padding: 0; text-align: left; width: fit-content;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.95rem; font-weight: 500; color: rgba(242, 240, 234, 0.88);
+  background: none; border: 0; padding: 0; text-align: left;
+  width: fit-content; transition: color 0.18s var(--ease);
 }
-.footer-col a:hover, .footer-col button.linklike:hover { color: var(--blue); }
+.footer-col a:hover, .footer-col button.linklike:hover { color: #fff; }
+.footer-col button.linklike svg { flex: none; opacity: 0.7; }
+
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 1.3rem 0; font-size: 0.78rem; color: var(--muted);
-  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: 1.5rem;
+  font-size: 0.8rem; color: rgba(242, 240, 234, 0.45);
+  display: flex; justify-content: space-between; gap: 0.6rem 1.5rem; flex-wrap: wrap;
 }
 
 /* ---------------------------------------------------------------- modals */
@@ -575,8 +618,15 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 /* --------------------------------------------------------- announcement bar */
 .announce-bar {
   background: var(--ink); color: #f5f3ee; text-align: center; font-size: 0.84rem;
-  padding: 0.55rem 2.8rem; position: relative; z-index: 40;
+  padding: 0.6rem 3.2rem; position: relative; z-index: 40; line-height: 1.5;
 }
+.announce-bar button {
+  position: absolute; top: 50%; right: 0.6rem; transform: translateY(-50%);
+  width: 32px; height: 32px; display: grid; place-items: center;
+  background: none; border: 0; border-radius: 50%;
+  color: inherit; opacity: 0.7; font-size: 0.9rem;
+}
+.announce-bar button:hover { opacity: 1; background: rgba(255, 255, 255, 0.12); }
 .announce-bar strong { font-family: var(--font-display); }
 .announce-bar button {
   position: absolute; right: 0.8rem; top: 50%; transform: translateY(-50%);
@@ -624,12 +674,22 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
   .section { padding-block: var(--space-section-tight); }
   .carousel > * { flex: 0 0 min(78%, 300px); }
   .statement { padding-block: var(--space-section-tight); }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2.6rem; }
+  /* Stack of full-width targets reads better on a phone than two pills
+     side by side fighting for the same 320px. */
+  .footer-actions { display: grid; gap: 0.7rem; }
+  .footer-actions .btn-pill { width: 100%; }
+  .footer-col h5 { margin-bottom: 0.8rem; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
   .hero { min-height: 78svh; }
   .hero-content { padding-bottom: 3rem; }
   .load-more-wrap .btn-pill { min-width: 0; width: 100%; }
   .site-header { padding: 0.9rem 1rem; }
   .brand-name { font-size: 1.15rem; }
+  /* Comfortable tap targets on a phone. */
+  .footer-col ul { gap: 0.85rem; }
+  .footer-col a, .footer-col button.linklike { min-height: 24px; }
+  .footer-actions .btn-pill { min-height: 48px; }
 }
 
 /* Interior pages start under a fixed header: give the first band room. */
