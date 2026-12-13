@@ -128,6 +128,7 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: stretch;
   background: var(--paper);
+  padding-bottom: 1rem;
 }
 .split-bleed > .split-media { position: relative; min-height: clamp(340px, 46vw, 620px); }
 .split-bleed > .split-media img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
@@ -271,7 +272,7 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 
 /* ---------------------------------------------------------------- hero */
 .hero {
-  position: relative; min-height: 92svh; display: flex; align-items: flex-end;
+  position: relative; min-height: 100vh; display: flex; align-items: flex-end;
   color: #fff; overflow: hidden; background: var(--dark);
 }
 .hero-media { position: absolute; inset: 0; }
@@ -313,7 +314,7 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.8rem, 4vw, 4.5rem); align-items: center; }
 .split .frame { border-radius: var(--radius); overflow: hidden; }
 .split .frame.square { border-radius: 0; }
-.split .frame img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+.split .frame img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 4.5; }
 
 /* ---------------------------------------------------------------- carousel */
 /* A scroll row that fades out reads as a mistake: the heading sits dead
@@ -641,4 +642,9 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 .address-block {
   display: grid; gap: 0.1rem; font-style: normal; font-weight: 600;
   line-height: 1.55; margin: 0.4rem 0 0;
+}
+
+
+.about-home{
+  width: 100%;
 }

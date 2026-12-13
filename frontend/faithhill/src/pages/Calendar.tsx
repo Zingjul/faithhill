@@ -48,10 +48,10 @@ export default function Calendar() {
         </div>
       </section>
 
-      <section className="container" style={{ paddingBottom: "5rem", maxWidth: "820px" }}>
+      <section className="container" style={{ paddingBottom: "2rem", maxWidth: "820px" }}>
         <Reveal>
           <div className="frame" style={{ borderRadius: "var(--radius)", overflow: "hidden", marginBottom: "2.2rem" }}>
-            <img src="/images/outreach.jpg" alt="Church life at Faith Hill" style={{ width: "100%", aspectRatio: "21/8", objectFit: "cover" }} />
+            <img src="/images/calender_calender1.jpg" alt="Church life at Faith Hill" style={{ width: "100%", aspectRatio: "15/8", objectFit: "cover" }} />
           </div>
         </Reveal>
 

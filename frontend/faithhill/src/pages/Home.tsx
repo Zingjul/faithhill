@@ -47,7 +47,7 @@ export default function Home() {
 
       <header className="hero">
         <div className="hero-media">
-          <img src="/images/church-hero.jpg" alt="Sunday worship at Faith Hill" />
+          <img src="/images/church-hero.jpg" alt="Sunday worship at Faith Hill" /> {/* this line contains the image */}
         </div>
         <div className="hero-content container">
           <h1 className="h-xl">{serviceLine(times)}</h1>
@@ -62,7 +62,7 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="section center" aria-labelledby="about-home">
+      <section className="about-home section center" aria-labelledby="about-home">
         <div className="container">
           <Reveal>
             <h2 id="about-home" className="h-lg">About Us</h2>
@@ -79,7 +79,7 @@ export default function Home() {
       <section className="statement center" aria-labelledby="worship-home">
         <div className="container">
           <Reveal>
-            <p className="eyebrow">{sundayLabel}</p>
+            {/*<p className="eyebrow">{sundayLabel}</p>*/}
             <h2 id="worship-home" className="h-lg">Come Worship with Us</h2>
             <p className="lede">
               Join us in person! We’d love to host you. Find service times, directions,
@@ -100,7 +100,7 @@ export default function Home() {
         </div>
         <div className="split-copy">
           <Reveal>
-            <p className="eyebrow">Get involved</p>
+            {/*<p className="eyebrow">Get involved</p>*/}
             <h2 id="next-home" className="h-lg">Next Steps</h2>
             <p className="lede">
               Wondering how you can grow in your relationship with Jesus?
@@ -118,10 +118,10 @@ export default function Home() {
       <section aria-label="Our team and calendar">
         <div className="photo-halves">
           <Link to="/team" className="photo-half" aria-label="Meet our team">
-            <img src="/images/portrait-archbishop.jpg" alt="Our team" />
+            <img src="/images/home_leader1.jpg" alt="Our team" />
           </Link>
           <Link to="/calendar" className="photo-half" aria-label="See our calendar">
-            <img src="/images/outreach.jpg" alt="Church events" />
+            <img src="/images/calender1.jpg" alt="Church events" />
           </Link>
         </div>
         <div className="band-dark">
@@ -164,12 +164,13 @@ export default function Home() {
               <span className="play">▶</span>
             </Link>
           ) : (
-            <img src="/images/series-foundations.jpg" alt="" />
+            // <img src="/images/series-foundations.jpg" alt="" />
+            <img src="/images/home_latestteachings1.jpg" alt="" />
           )}
         </div>
         <div className="split-copy">
           <Reveal>
-            <p className="eyebrow">Watch or listen</p>
+            {/*<p className="eyebrow">Watch or listen</p>*/}
             <h2 id="teachings-home" className="h-lg">Latest Teachings</h2>
             <p className="lede">
               Missed Sunday or want to revisit the message? Catch the latest sermon

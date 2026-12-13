@@ -13,7 +13,7 @@ export default function Visit() {
     <>
       <header className="hero">
         <div className="hero-media">
-          <img src="/images/lobby-connect.jpg" alt="Welcome to Faith Hill" />
+          <img src="/images/calender_calender1.jpg" alt="Welcome to Faith Hill" />
         </div>
         <div className="hero-content container">
           <h1 className="h-xl" style={{ maxWidth: "18ch" }}>
@@ -27,11 +27,11 @@ export default function Visit() {
         <div className="container split" style={{ alignItems: "start" }}>
           <Reveal>
             <div className="frame">
-              <img src="/images/church-hero.jpg" alt="Inside a Sunday service" />
+              <img src="/images/visit_visit2.jpg" alt="Inside a Sunday service" />
             </div>
           </Reveal>
           <Reveal delay={1}>
-            <p className="eyebrow">Service times</p>
+            {/*<p className="eyebrow">Service times</p>*/}
             <h2 id="service-times" className="h-md" style={{ marginBottom: "1rem" }}>
               Service Times
             </h2>
@@ -62,7 +62,7 @@ export default function Visit() {
         <div className="container">
           <Reveal>
             <div className="panel-card center" style={{ padding: "3rem 1.5rem" }}>
-              <p className="eyebrow">{VISIT.locationLabel}</p>
+              {/*<p className="eyebrow">{VISIT.locationLabel}</p>*/}
               <h2 className="h-lg">{VISIT.locationTitle}</h2>
               <p className="lede" style={{ marginBottom: "1.2rem" }}>{VISIT.locationBody}</p>
               <address className="address-block">
@@ -91,9 +91,9 @@ export default function Visit() {
       <section className="section" aria-labelledby="parking">
         <div className="container split" style={{ alignItems: "start" }}>
           <Reveal>
-            <p className="eyebrow" style={{ fontStyle: "italic", textTransform: "none", letterSpacing: 0, fontSize: "0.85rem" }}>
+            {/*<p className="eyebrow" style={{ fontStyle: "italic", textTransform: "none", letterSpacing: 0, fontSize: "0.85rem" }}>
               I’m coming!
-            </p>
+            </p>*/}
             <h2 id="parking" className="h-md">Where do I park?</h2>
           </Reveal>
           <Reveal delay={1}>
@@ -109,7 +109,7 @@ export default function Visit() {
             <article className="img-card" style={{ minHeight: "300px" }}>
               <img src="/images/lobby-connect.jpg" alt="Welcome desk" />
               <div className="img-card-body">
-                <p className="eyebrow">Say hello</p>
+                {/*<p className="eyebrow">Say hello</p>*/}
                 <h3>Your First Stop</h3>
                 <p>{VISIT.firstStop}</p>
                 <div className="hero-actions">
@@ -124,7 +124,7 @@ export default function Visit() {
             <article className="img-card" style={{ minHeight: "300px" }}>
               <img src="/images/kids-ministry.jpg" alt="Children's church" />
               <div className="img-card-body">
-                <p className="eyebrow">Faith Hill Kids</p>
+                {/*<p className="eyebrow">Faith Hill Kids</p>*/}
                 <h3>Have Kids?</h3>
                 <p>{VISIT.kids}</p>
                 <div className="hero-actions">
@@ -142,7 +142,7 @@ export default function Visit() {
       <section className="section center" aria-labelledby="faq">
         <div className="container" style={{ maxWidth: "760px" }}>
           <Reveal>
-            <p className="eyebrow">{VISIT.faqIntro}</p>
+            {/*<p className="eyebrow">{VISIT.faqIntro}</p>*/}
             <h2 id="faq" className="h-lg" style={{ marginBottom: "2rem" }}>
               Frequently Asked Questions
             </h2>

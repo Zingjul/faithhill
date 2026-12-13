@@ -81,11 +81,11 @@ export default function Header() {
               {item.label}
             </NavLink>
           ))}
-          <div className="menu-cta">
+{/*          <div className="menu-cta">
             <NavLink to="/give" className="btn-pill" onClick={() => setOpen(false)} tabIndex={open ? 0 : -1}>
               Give
             </NavLink>
-          </div>
+          </div>*/}
         </nav>
       </div>
     </>

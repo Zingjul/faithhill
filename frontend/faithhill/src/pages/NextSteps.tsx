@@ -34,7 +34,7 @@ export default function NextSteps() {
     <>
       <header className="hero hero-slim">
         <div className="hero-media">
-          <img src="/images/community-groups.jpg" alt="Community at Faith Hill" />
+          <img src="/images/about-worship.jpg" alt="Community at Faith Hill" />
         </div>
         <div className="hero-content container">
           <h1 className="h-xl" style={{ fontSize: "clamp(2.4rem, 5.5vw, 4rem)" }}>

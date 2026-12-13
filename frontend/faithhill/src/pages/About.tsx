@@ -7,8 +7,9 @@ import { useModals } from "../components/modals";
 import { MISSION, MISSION_LABEL, OUR_STORY, VISION, WHY_FAITH_HILL } from "../copy";
 
 const VALUE_IMAGES = [
-  "/images/about-worship.jpg",
-  "/images/community-groups.jpg",
+  "/images/about-us1.jpg",
+  "/images/about-us2.jpg",
+  "/images/about-us3.jpg",
   "/images/lobby-connect.jpg",
   "/images/outreach.jpg",
 ];
@@ -28,11 +29,11 @@ export default function About() {
       {/* Vision: full-bleed image, statement copy. Padded for the fixed header. */}
       <section className="split-bleed about-vision" aria-labelledby="about-vision">
         <div className="split-media">
-          <img src="/images/about-worship.jpg" alt="Worship at Faith Hill" />
+          <img src="/images/about-us4.jpg" alt="Worship at Faith Hill" />
         </div>
         <div className="split-copy">
           <Reveal>
-            <p className="eyebrow">Our vision</p>
+            {/*<p className="eyebrow">Our vision</p>*/}
             <h1 id="about-vision" className="h-lg">{VISION}</h1>
           </Reveal>
         </div>
@@ -48,7 +49,7 @@ export default function About() {
             <CarouselRow
               heading={
                 <div>
-                  <p className="eyebrow">What we hold to</p>
+                  {/*<p className="eyebrow">What we hold to</p>*/}
                   <h2 id="values" className="h-lg">Our Values</h2>
                   <p className="lede">
                     The convictions that shape how we worship, serve and welcome
@@ -77,8 +78,9 @@ export default function About() {
         className="section center on-dark"
         aria-labelledby="mission"
         style={{
-          backgroundImage: "url(/images/mission-band.jpg)",
+          backgroundImage: "url(/images/about-us2.jpg)",
           backgroundSize: "cover",
+          background: "black",
           backgroundPosition: "center",
           color: "#fff",
           position: "relative",
@@ -87,9 +89,6 @@ export default function About() {
         <div style={{ position: "absolute", inset: 0, background: "rgba(10,12,18,0.55)" }} />
         <div className="container" style={{ position: "relative" }}>
           <Reveal>
-            <p className="eyebrow" style={{ color: "rgba(255,255,255,0.7)" }}>
-              {MISSION_LABEL}
-            </p>
             <h2 className="h-lg" id="mission">
               Our Mission
             </h2>
@@ -105,11 +104,11 @@ export default function About() {
         <div className="container split">
           <Reveal>
             <div className="frame">
-              <img src="/images/church-hero.jpg" alt="Life at Faith Hill" />
+              <img src="/images/about_leader2.jpg" alt="Life at Faith Hill" />
             </div>
           </Reveal>
           <Reveal delay={1}>
-            <p className="eyebrow">{WHY_FAITH_HILL.label}</p>
+            {/*<p className="eyebrow">{WHY_FAITH_HILL.label}</p>*/}
             <h2 className="h-md">{WHY_FAITH_HILL.headline}</h2>
             <p className="lede">{WHY_FAITH_HILL.body}</p>
           </Reveal>
@@ -157,7 +156,7 @@ export default function About() {
           </Reveal>
           <Reveal delay={1}>
             <div className="frame" style={{ maxWidth: "720px", margin: "2rem auto 0", borderRadius: "var(--radius)", overflow: "hidden" }}>
-              <img src="/images/mission-band.jpg" alt="The Faith Hill family" style={{ width: "100%" }} />
+              <img src="/images/about-us1.jpg" alt="The Faith Hill family" style={{ width: "100%" }} />
             </div>
           </Reveal>
         </div>
