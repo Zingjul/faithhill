@@ -10,14 +10,14 @@ const STEP_IMAGES: Record<string, string> = {
   Connect: "/images/lobby-connect.jpg",
   Pray: "/images/about-worship.jpg",
   Contact: "/images/church-hero.jpg",
-  Give: "/images/outreach.jpg",
+  Give: "/images/visit_visit2.jpg",
 };
 
 const MINISTRY_IMAGES = [
   "/images/kids-ministry.jpg",
   "/images/about-worship.jpg",
-  "/images/community-groups.jpg",
-  "/images/outreach.jpg",
+  "/images/about-us2.jpg",
+  "/images/visit_visit2.jpg",
 ];
 
 export default function NextSteps() {

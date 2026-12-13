@@ -50,6 +50,7 @@ export default function Home() {
           <img src="/images/church-hero.jpg" alt="Sunday worship at Faith Hill" /> {/* this line contains the image */}
         </div>
         <div className="hero-content container">
+          <p className="eyebrow">{sundayLabel}</p>
           <h1 className="h-xl">{serviceLine(times)}</h1>
           <div className="hero-actions">
             <Link to="/visit" className="btn-pill">
@@ -164,7 +165,7 @@ export default function Home() {
               <span className="play">▶</span>
             </Link>
           ) : (
-            // <img src="/images/series-foundations.jpg" alt="" />
+            // <img src="/images/home_latestteachings1.jpg" alt="" />
             <img src="/images/home_latestteachings1.jpg" alt="" />
           )}
         </div>
