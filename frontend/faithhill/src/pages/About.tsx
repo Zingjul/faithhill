@@ -4,14 +4,14 @@ import Accordion, { AccordionItem } from "../components/Accordion";
 import CarouselRow from "../components/CarouselRow";
 import Reveal from "../components/Reveal";
 import { useModals } from "../components/modals";
-import { MISSION, MISSION_LABEL, OUR_STORY, VISION, WHY_FAITH_HILL } from "../copy";
+import { MISSION, OUR_STORY, VISION, WHY_FAITH_HILL } from "../copy";
 
 const VALUE_IMAGES = [
   "/images/about-us1.jpg",
   "/images/about-us2.jpg",
   "/images/about-us3.jpg",
   "/images/lobby-connect.jpg",
-  "/images/outreach.jpg",
+  "/images/visit_visit2.jpg",
 ];
 
 export default function About() {

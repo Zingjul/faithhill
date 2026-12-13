@@ -207,7 +207,7 @@ export function sermonArtwork(s: Sermon): string {
     mediaUrl(s.thumbnail) ||
     s.youtube_thumbnail ||
     mediaUrl(s.series_detail?.artwork) ||
-    "/images/series-foundations.jpg"
+    "/images/home_latestteachings1.jpg"
   );
 }
 
