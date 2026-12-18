@@ -20,13 +20,9 @@ const NAV = [
 ];
 
 export function Logo() {
-  return (
-    <svg viewBox="0 0 40 40" fill="none" aria-hidden>
-      <circle cx="20" cy="20" r="18.5" stroke="currentColor" strokeWidth="2.4" />
-      <path d="M6 27 L15 14 L20 21 L26 11 L34 27" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" fill="none" />
-      <path d="M26 11 V 27" stroke="currentColor" strokeWidth="2.4" />
-    </svg>
-  );
+  // The church's own mark (mountain, flame, rays) on a transparent ground.
+  // Decorative: the wordmark sits next to it in every place this is used.
+  return <img className="brand-mark" src="/logo.png" alt="" width={471} height={478} />;
 }
 
 /** Pages whose top is a full-bleed photo (white logo needed). */

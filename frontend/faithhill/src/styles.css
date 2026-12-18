@@ -216,7 +216,12 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 }
 .site-header > * { pointer-events: auto; }
 .brand-link { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--ink); }
-.brand-link svg { width: 34px; height: 34px; }
+.brand-link .brand-mark {
+  display: block; height: 46px; width: auto;
+  /* The mark's mass sits bottom-left (rays rise to the top right), so nudge
+     it down a touch to sit optically level with the wordmark. */
+  margin-bottom: -3px;
+}
 .brand-name { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; letter-spacing: -0.02em; }
 .site-header.on-hero .brand-link { color: #fff; }
 
@@ -534,6 +539,7 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 
 /* --- brand column ------------------------------------------------------- */
 .footer-brand .brand-link { color: #fff; margin-bottom: 1.4rem; }
+.footer-brand .brand-mark { height: 58px; }
 .footer-brand .brand-link:hover { opacity: 0.85; }
 .footer-times {
   font-family: var(--font-display); font-weight: 600;
