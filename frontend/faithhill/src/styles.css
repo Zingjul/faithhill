@@ -707,6 +707,14 @@ h3, .h-sm { font-size: var(--t-h4); letter-spacing: -0.01em; }
 
 /* Interior pages start under a fixed header: give the first band room. */
 .about-vision { padding-top: 4.5rem; }
+
+/* The vision is a 45-word statement, not a headline: display size would run
+   to nine lines of 4.5rem type in the half-width column. */
+.about-vision .vision-statement {
+  font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+  font-weight: 600; line-height: 1.28; letter-spacing: -0.015em;
+  max-width: 26ch;
+}
 @media (max-width: 980px) {
   .about-vision { padding-top: 4rem; }
 }

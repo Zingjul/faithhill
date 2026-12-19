@@ -33,8 +33,8 @@ export default function About() {
         </div>
         <div className="split-copy">
           <Reveal>
-            {/*<p className="eyebrow">Our vision</p>*/}
-            <h1 id="about-vision" className="h-lg">{VISION}</h1>
+            <p className="eyebrow">Our vision</p>
+            <h1 id="about-vision" className="vision-statement">{VISION}</h1>
           </Reveal>
         </div>
       </section>

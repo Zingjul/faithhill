@@ -30,13 +30,12 @@ export const CHURCH = {
 export const ABOUT_STATEMENT =
   "Faith Hill is one big family connected by cords of fellowship and love, with Jesus at the centre — a solution hub for the hurting, the rejected, and the restless, and a place to discover who you truly are in Christ.";
 
-/** The church's own vision, in their words. */
+/** The church's own vision and mission, exactly as written on their walls. */
 export const VISION =
-  "A chosen people, set apart to be a blessing to the nations of the earth.";
+  "To be a Church unveiling the mind of God equipping every believer for the work of the ministry by helping them discover the gift & talent in them and creating an atmosphere where the hurting can find acceptance, hope and love";
 
-export const MISSION_LABEL = "His Kingdom Come";
 export const MISSION =
-  "To unveil the mind of God for the nations through the finished work of Jesus Christ — a place where people find purpose, life vision, and the truth of who they are in Him.";
+  "To build lives by teaching and evangelizing by the word of faith and praying without ceasing";
 
 export const WHY_FAITH_HILL = {
   label: "Why Faith Hill?",
