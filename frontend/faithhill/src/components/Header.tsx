@@ -1,6 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { CHURCH } from "../copy";
 
 /* The menu-open state is shared so pages can dim their content if needed. */
 const MenuContext = createContext<{ open: boolean; setOpen: (v: boolean) => void }>({
@@ -51,9 +50,13 @@ export default function Header() {
   return (
     <>
       <header className={`site-header${onHero ? " on-hero" : ""}${open ? " menu-open" : ""}`} id="site-header">
-        <Link to="/" className="brand-link" onClick={() => setOpen(false)}>
+        <Link
+          to="/"
+          className="brand-link"
+          onClick={() => setOpen(false)}
+          aria-label="Faith Hill — home"
+        >
           <Logo />
-          <span className="brand-name">{CHURCH.name}</span>
         </Link>
         <button
           type="button"
